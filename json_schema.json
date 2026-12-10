@@ -1,0 +1,41 @@
+
+{
+    "type": "object",
+    "properties": {
+        "student_id": {
+            "type": "integer"
+        },
+        "name": {
+            "type": "string",
+            "minLength": 1
+        },
+        "age": {
+            "type": "integer",
+            "minimum": 16,
+            "maximum": 30
+        },
+        "department": {
+            "type": "string",
+            "enum": ["AI&DS", "CSE", "IT", "ECE"]
+        },
+        "marks": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+        },
+        "attendance": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+        }
+    },
+    "required": [
+        "student_id",
+        "name",
+        "age",
+        "department",
+        "marks",
+        "attendance"
+    ],
+    "additionalProperties": false
+}

@@ -1,0 +1,82 @@
+[
+    {
+        "student_id": "101",
+        "name": "arun",
+        "age": "20",
+        "department": "AI&DS",
+        "marks": "85.5",
+        "attendance": "80"
+    },
+    {
+        "student_id": "102",
+        "name": "Ravi",
+        "age": "1",
+        "department": "CSE",
+        "marks": "90",
+        "attendance": "95"
+    },
+    {
+        "student_id": "103",
+        "name": "Priya",
+        "age": "20",
+        "department": "IT",
+        "marks": "92.5",
+        "attendance": "98"
+    },
+    {
+        "student_id": "104",
+        "name": "John",
+        "age": "22",
+        "department": "ECE",
+        "marks": "76",
+        "attendance": "80"
+    },
+    {
+        "student_id": "105",
+        "name": "Divya",
+        "age": "21",
+        "department": "AI&DS",
+        "marks": "88",
+        "attendance": "90"
+    },
+    {
+        "student_id": "106",
+        "name": "Karthik",
+        "age": "20",
+        "department": "CSE",
+        "marks": "67.5",
+        "attendance": "75"
+    },
+    {
+        "student_id": "107",
+        "name": "Meena",
+        "age": "22",
+        "department": "IT",
+        "marks": "95",
+        "attendance": "97"
+    },
+    {
+        "student_id": "108",
+        "name": "Surya",
+        "age": "21",
+        "department": "ECE",
+        "marks": "72",
+        "attendance": "85"
+    },
+    {
+        "student_id": "109",
+        "name": "Anitha",
+        "age": "20",
+        "department": "AI&DS",
+        "marks": "81",
+        "attendance": "88"
+    },
+    {
+        "student_id": "110",
+        "name": "Vijay",
+        "age": "23",
+        "department": "CSE",
+        "marks": "79.5",
+        "attendance": "82"
+    }
+]

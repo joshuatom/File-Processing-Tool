@@ -1,0 +1,11 @@
+student_id,name,age,department,marks,attendance
+101,,jj,AI&DS,85.5,"80"
+102,Ravi,21,CSE,90,95
+103,Priya,20,IT,92.5,98
+104,John,22,ECE,76,80
+105,Divya,21,AI&DS,88,90
+106,Karthik,20,CSE,67.5,75
+107,Meena,22,IT,95,97
+108,Surya,21,ECE,72,85
+109,Anitha,20,AI&DS,81,88
+110,Vijay,23,CSE,79.5,82
