@@ -1,7 +1,7 @@
 - [x] Read CSV file
 - [x] Convert CSV to JSON
 - [x] JSON Schema created
-- [ ] Manifest generation (in progress)
+- [x] Manifest generation (in progress)
 - [ ] Data cleaning
 - [ ] Duplicate removal
 - [ ] Type transformation
