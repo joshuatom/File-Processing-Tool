@@ -1,0 +1,12 @@
+- [x] Read CSV file
+- [x] Convert CSV to JSON
+- [x] JSON Schema created
+- [ ] Manifest generation (in progress)
+- [ ] Data cleaning
+- [ ] Duplicate removal
+- [ ] Type transformation
+- [ ] Schema validation with rejected records file
+- [ ] Database ingestion (SQLite)
+- [ ] Processing report
+- [ ] main.py command-line interface
+- [ ] Tests
