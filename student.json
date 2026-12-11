@@ -1,7 +1,7 @@
 [
     {
         "student_id": "101",
-        "name": "arun",
+        "name": "Arun",
         "age": "20",
         "department": "AI&DS",
         "marks": "85.5",
@@ -10,7 +10,7 @@
     {
         "student_id": "102",
         "name": "Ravi",
-        "age": "1",
+        "age": "21",
         "department": "CSE",
         "marks": "90",
         "attendance": "95"
@@ -78,5 +78,13 @@
         "department": "CSE",
         "marks": "79.5",
         "attendance": "82"
+    },
+    {
+        "student_id": "111",
+        "name": "Anitha",
+        "age": "20",
+        "department": "AI&DS",
+        "marks": "81",
+        "attendance": "88"
     }
 ]

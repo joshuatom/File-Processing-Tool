@@ -1,0 +1,42 @@
+{
+    "file_name": "csv_data.csv",
+    "extension": ".csv",
+    "size_bytes": 319,
+    "size_readable": "319.0 B",
+    "modified_at": "2026-12-11 17:58:41",
+    "row_count": 11,
+    "columns": [
+        {
+            "name": "student_id",
+            "d_type": "integer",
+            "empty": 2
+        },
+        {
+            "name": "name",
+            "d_type": "string",
+            "empty": 0
+        },
+        {
+            "name": "age",
+            "d_type": "integer",
+            "empty": 0
+        },
+        {
+            "name": "department",
+            "d_type": "string",
+            "empty": 1
+        },
+        {
+            "name": "marks",
+            "d_type": "float",
+            "empty": 1
+        },
+        {
+            "name": "attendance",
+            "d_type": "integer",
+            "empty": 0
+        }
+    ],
+    "column_count": 6,
+    "generated_at": "2026-12-11 17:58:46"
+}
