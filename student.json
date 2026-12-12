@@ -1,16 +1,16 @@
 [
     {
         "student_id": "101",
-        "name": "Arun",
-        "age": "20",
-        "department": "AI&DS",
+        "name": null,
+        "age": 20,
+        "department": "aI&DS",
         "marks": "85.5",
         "attendance": "80"
     },
     {
         "student_id": "102",
-        "name": "Ravi",
-        "age": "21",
+        "name": "abcd",
+        "age": "abc",
         "department": "CSE",
         "marks": "90",
         "attendance": "95"

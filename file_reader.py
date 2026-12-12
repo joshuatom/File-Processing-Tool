@@ -1,18 +1,20 @@
+# import csv
+# import pathlib as path
+# import json
+# def file_reader(path):
+#       data=[]
+#       with open(path,newline="",encoding="utf-8-sig") as file:
+#             d=csv.DictReader(file)
+            
+#             for i in d:
+#                data.append(i)
+#       with open("read_file.json","w",encoding="utf-8-sig") as file:
+#             json.dump(data,file,indent=4)
+#       return data 
+# file_reader("csv_data.csv")
 import csv
-import json
-list=[]
-with open("csv_data.csv","r") as file:
-      reader=csv.DictReader(file)
-      data=[]
-      for row in reader:
-            data.append(row)
-with open("student.json","w",encoding="utf-8")as file:
-      json.dump(data,file,indent=4)
-      # print(reader.fieldnames)
-      # for i in reader:    
-      #     list.append(i["name","marks"])
-      # for i in range(len(list)):
-      #      if len(list[i]) < 5 :
-      #        print(list[i])
-      #      else:
-      #          pass
+
+def file_reader(path):
+    with open(path, newline="", encoding="utf-8-sig") as file:
+        for row in csv.DictReader(file):
+            yield row
