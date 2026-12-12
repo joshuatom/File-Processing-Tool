@@ -2,7 +2,7 @@
 - [x] Convert CSV to JSON
 - [x] JSON Schema created
 - [x] Manifest generation (in progress)
-- [ ] Data cleaning
+- [x] Data cleaning
 - [ ] Duplicate removal
 - [ ] Type transformation
 - [ ] Schema validation with rejected records file
